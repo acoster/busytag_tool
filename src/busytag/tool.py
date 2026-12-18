@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: Apache-2.0
 from os.path import basename, expanduser, exists
 from typing import List, Optional
 
