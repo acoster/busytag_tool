@@ -83,3 +83,7 @@ bt.set_led_solid_color(LedConfig(LedPin.ALL, 'FF0000'))
 Publishing the release triggers the `Publish to PyPI` workflow, which checks the tag against the package version, runs
 the tests, builds the package and uploads it to PyPI using
 [trusted publishing](https://docs.pypi.org/trusted-publishers/).
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE).
